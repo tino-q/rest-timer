@@ -4,6 +4,10 @@ A small iPhone rest timer for the gym. Tap 1:00, 1:30 or 2:00 between sets. The 
 
 <img src="docs/screenshot.png" width="320" alt="Rest Timer main screen">
 
+The Live Activity on the Lock Screen:
+
+<img src="docs/live-activity.png" width="480" alt="Rest Timer Live Activity with 1:00, 1:30 and 2:00 buttons">
+
 ## Features
 
 - Three rest buttons. You can change each duration with − and +.
