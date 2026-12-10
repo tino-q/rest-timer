@@ -1,0 +1,13 @@
+.build/
+.bsp/
+.swiftpm/
+build/
+xcuserdata/
+.DS_Store
+
+# xtool output: only the generated Xcode project is versioned, so a pull is enough to open it.
+apps/*/xtool/*.app
+apps/*/xtool/.xtool-tmp/DerivedData/
+apps/*/xtool/.xtool-tmp/*-App/
+apps/*/xtool/.xtool-tmp/*-Extension/
+apps/*/xtool/.xtool-tmp/empty.c

@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4A6B9A9C94D752D45BAD5321 /* empty.c in Sources */ = {isa = PBXBuildFile; fileRef = A93956889B0DB960DF0CE0DD /* empty.c */; };
+		51BA917A7E502113C56D907F /* empty.c in Sources */ = {isa = PBXBuildFile; fileRef = 5228DD9306AA2180C3E5B1B6 /* empty.c */; };
+		86F7FF38D3A20BA966DEC24A /* RestTimerWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = FB535EF809744FABC8353C08 /* RestTimerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		87BDADFD788CDA2AF134882C /* RestTimerWidget in Frameworks */ = {isa = PBXBuildFile; productRef = D0C6CE23D6B0E15F60810408 /* RestTimerWidget */; };
+		A5FFA1980352040DFBCD3CD3 /* ../../Icon.png in Copy Root Resources */ = {isa = PBXBuildFile; fileRef = FDB79DC0871EC1E29657D0D5 /* ../../Icon.png */; };
+		B30C5BDC0F36F791EFF74AA0 /* RestTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 179B698B4DBDB9C3B992E010 /* RestTimer */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3121DB7A65F4234890EECFC8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94145C1F266B89079B5DA628 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = "xtool:RestTimerWidget";
+			remoteInfo = "RestTimerWidget-Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		365BC63AA39EA3107D27F386 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				86F7FF38D3A20BA966DEC24A /* RestTimerWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0A8033C9456967C06422F3D /* Copy Root Resources */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+				A5FFA1980352040DFBCD3CD3 /* ../../Icon.png in Copy Root Resources */,
+			);
+			name = "Copy Root Resources";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5228DD9306AA2180C3E5B1B6 /* empty.c */ = {isa = PBXFileReference; path = empty.c; sourceTree = "<group>"; };
+		62036067918F72EED1FAF914 /* RestTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RestTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A304591E6D4CC3FA88D7875C /* Info.plist */ = {isa = PBXFileReference; path = Info.plist; sourceTree = "<group>"; };
+		A93956889B0DB960DF0CE0DD /* empty.c */ = {isa = PBXFileReference; path = empty.c; sourceTree = "<group>"; };
+		EED3DC896345E52CBB0352A5 /* Info.plist */ = {isa = PBXFileReference; path = Info.plist; sourceTree = "<group>"; };
+		FB535EF809744FABC8353C08 /* RestTimerWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RestTimerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDB79DC0871EC1E29657D0D5 /* ../../Icon.png */ = {isa = PBXFileReference; path = ../../Icon.png; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0B9E9A877F1AF902E2A974B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87BDADFD788CDA2AF134882C /* RestTimerWidget in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B956D56D7D208B12695BCB5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B30C5BDC0F36F791EFF74AA0 /* RestTimer in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06594288A634D91FFB590CCE /* RestTimer */ = {
+			isa = PBXGroup;
+			children = (
+				A93956889B0DB960DF0CE0DD /* empty.c */,
+				A304591E6D4CC3FA88D7875C /* Info.plist */,
+				FDB79DC0871EC1E29657D0D5 /* ../../Icon.png */,
+			);
+			path = RestTimer;
+			sourceTree = "<group>";
+		};
+		4829FF82C38722746008CA7E = {
+			isa = PBXGroup;
+			children = (
+				06594288A634D91FFB590CCE /* RestTimer */,
+				7D508B0A23907DD7EE0C4136 /* RestTimerWidget */,
+				573FDA9FCABEDCEBC5165507 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		573FDA9FCABEDCEBC5165507 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				62036067918F72EED1FAF914 /* RestTimer.app */,
+				FB535EF809744FABC8353C08 /* RestTimerWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7D508B0A23907DD7EE0C4136 /* RestTimerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				5228DD9306AA2180C3E5B1B6 /* empty.c */,
+				EED3DC896345E52CBB0352A5 /* Info.plist */,
+			);
+			path = RestTimerWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		"xtool:RestTimer" /* RestTimer-App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1A8BCB85591FEF11874A796 /* Build configuration list for PBXNativeTarget "RestTimer-App" */;
+			buildPhases = (
+				32165392F2F864E361BC0D56 /* Sources */,
+				7B956D56D7D208B12695BCB5 /* Frameworks */,
+				F0A8033C9456967C06422F3D /* Copy Root Resources */,
+				365BC63AA39EA3107D27F386 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D443116B0246E23FACDEB109 /* PBXTargetDependency */,
+			);
+			name = "RestTimer-App";
+			packageProductDependencies = (
+				179B698B4DBDB9C3B992E010 /* RestTimer */,
+			);
+			productReference = 62036067918F72EED1FAF914 /* RestTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		"xtool:RestTimerWidget" /* RestTimerWidget-Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F3B0D2464E87E7E188A7C56 /* Build configuration list for PBXNativeTarget "RestTimerWidget-Extension" */;
+			buildPhases = (
+				E532DBE3C02DE1959F423705 /* Sources */,
+				0B9E9A877F1AF902E2A974B4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "RestTimerWidget-Extension";
+			packageProductDependencies = (
+				D0C6CE23D6B0E15F60810408 /* RestTimerWidget */,
+			);
+			productReference = FB535EF809744FABC8353C08 /* RestTimerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		94145C1F266B89079B5DA628 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 0BE3938026B8EA136028790E /* Build configuration list for PBXProject "RestTimer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 4829FF82C38722746008CA7E;
+			packageReferences = (
+				6D5B52F387AB54C983183D3D /* XCLocalSwiftPackageReference "../.." */,
+			);
+			productRefGroup = 573FDA9FCABEDCEBC5165507 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				"xtool:RestTimer" /* RestTimer-App */,
+				"xtool:RestTimerWidget" /* RestTimerWidget-Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		32165392F2F864E361BC0D56 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A6B9A9C94D752D45BAD5321 /* empty.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E532DBE3C02DE1959F423705 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51BA917A7E502113C56D907F /* empty.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D443116B0246E23FACDEB109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "RestTimerWidget-Extension";
+			target = "xtool:RestTimerWidget" /* RestTimerWidget-Extension */;
+			targetProxy = 3121DB7A65F4234890EECFC8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1DD1B470FCF781B0CD7858A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RestTimerWidget/Info.plist;
+				"LD_RUNPATH_SEARCH_PATHS[sdk=iphone*]" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinoq.restimer.Widget;
+				PRODUCT_NAME = RestTimerWidget;
+				"TARGETED_DEVICE_FAMILY[sdk=iphone*]" = "1,2";
+			};
+			name = Release;
+		};
+		2B90AA4F68CBD65009FF74C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DRIVERKIT_DEPLOYMENT_TARGET = 21.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				"IPHONEOS_DEPLOYMENT_TARGET[__platform_filter=ios-maccatalyst]" = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SDK_VARIANT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TVOS_DEPLOYMENT_TARGET = 15.0;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
+		479D15F6CBDFD4C7B7B250F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RestTimerWidget/Info.plist;
+				"LD_RUNPATH_SEARCH_PATHS[sdk=iphone*]" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinoq.restimer.Widget;
+				PRODUCT_NAME = RestTimerWidget;
+				"TARGETED_DEVICE_FAMILY[sdk=iphone*]" = "1,2";
+			};
+			name = Debug;
+		};
+		7FBDB5DFAF1DAD729D830F45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DRIVERKIT_DEPLOYMENT_TARGET = 21.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				"IPHONEOS_DEPLOYMENT_TARGET[__platform_filter=ios-maccatalyst]" = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SDK_VARIANT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TVOS_DEPLOYMENT_TARGET = 15.0;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Debug;
+		};
+		BE7C771AEDF0D11F22478D3B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RestTimer/Info.plist;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = (
+					UIInterfaceOrientationPortrait,
+				);
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad[sdk=iphone*]" = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=iphone*]" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinoq.restimer;
+				PRODUCT_NAME = RestTimer;
+				"TARGETED_DEVICE_FAMILY[sdk=iphone*]" = "1,2";
+			};
+			name = Release;
+		};
+		DD92E957CAFFECB534D0AD71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RestTimer/Info.plist;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = (
+					UIInterfaceOrientationPortrait,
+				);
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad[sdk=iphone*]" = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+					UIInterfaceOrientationLandscapeLeft,
+					UIInterfaceOrientationLandscapeRight,
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=iphone*]" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinoq.restimer;
+				PRODUCT_NAME = RestTimer;
+				"TARGETED_DEVICE_FAMILY[sdk=iphone*]" = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0BE3938026B8EA136028790E /* Build configuration list for PBXProject "RestTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FBDB5DFAF1DAD729D830F45 /* Debug */,
+				2B90AA4F68CBD65009FF74C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4F3B0D2464E87E7E188A7C56 /* Build configuration list for PBXNativeTarget "RestTimerWidget-Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				479D15F6CBDFD4C7B7B250F7 /* Debug */,
+				1DD1B470FCF781B0CD7858A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1A8BCB85591FEF11874A796 /* Build configuration list for PBXNativeTarget "RestTimer-App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD92E957CAFFECB534D0AD71 /* Debug */,
+				BE7C771AEDF0D11F22478D3B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6D5B52F387AB54C983183D3D /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		179B698B4DBDB9C3B992E010 /* RestTimer */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RestTimer;
+		};
+		D0C6CE23D6B0E15F60810408 /* RestTimerWidget */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RestTimerWidget;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 94145C1F266B89079B5DA628 /* Project object */;
+}

@@ -1,0 +1,10 @@
+version: 1
+bundleID: com.tinoq.restimer
+displayName: Rest Timer
+iconPath: Icon.png
+product: RestTimer
+infoPath: App-Info.plist
+extensions:
+  - product: RestTimerWidget
+    bundleID: com.tinoq.restimer.Widget
+    infoPath: Widget-Info.plist
